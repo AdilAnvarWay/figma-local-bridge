@@ -1,0 +1,2 @@
+# Keep the patch byte-exact: some lines must keep CRLF for git apply to match upstream files.
+*.patch -text
